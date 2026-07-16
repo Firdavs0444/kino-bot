@@ -8,10 +8,7 @@ from flask import Flask
 
 logging.basicConfig(level=logging.INFO)
 telebot.logger.setLevel(logging.DEBUG)
-
-# ============ SOZLAMALAR ============
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8747524748:AAFCsY01ZOSRfunqYRWx6RJDAL0Y-ESxxQU")
-
+BOT_TOKEN = "8747524748:AAFCsY01ZOSRfunqYRWx6RJDAL0Y-ESxxQU"
 REQUIRED_CHANNELS = [
     "@new2026kdramma",
     "@kdramaN1_2026",
